@@ -1,0 +1,4466 @@
+{
+"/public/files/bg/bg_umovu_2.png": {
+"w": 1423,
+"h": 980,
+"files": {
+"800": "assets/img/brand/bg-umovu-2-3bfdf9-800.webp",
+"1423": "assets/img/brand/bg-umovu-2-3bfdf9-1423.webp"
+}
+},
+"/public/files/docs/dozvil_09_08_19.png": {
+"w": 187,
+"h": 261,
+"files": {
+"187": "assets/img/docs/dozvil-09-08-19-f4285f-187.webp"
+}
+},
+"/public/files/docs/licensiz_tov_standart.jpg": {
+"w": 187,
+"h": 261,
+"files": {
+"187": "assets/img/docs/licensiz-tov-standart-1d4931-187.webp"
+}
+},
+"/public/files/flats/7/a/1c1.png": {
+"w": 477,
+"h": 650,
+"files": {
+"477": "assets/img/plans/1c1-c156f2-477.webp"
+}
+},
+"/public/files/flats/7/a/1c2.png": {
+"w": 501,
+"h": 650,
+"files": {
+"501": "assets/img/plans/1c2-8574f7-501.webp"
+}
+},
+"/public/files/flats/7/a/1c3.png": {
+"w": 504,
+"h": 650,
+"files": {
+"504": "assets/img/plans/1c3-4f9c57-504.webp"
+}
+},
+"/public/files/flats/7/a/1c8.png": {
+"w": 710,
+"h": 361,
+"files": {
+"640": "assets/img/plans/1c8-d41aac-640.webp",
+"710": "assets/img/plans/1c8-d41aac-710.webp"
+}
+},
+"/public/files/flats/7/a/1c8_.png": {
+"w": 710,
+"h": 587,
+"files": {
+"640": "assets/img/plans/1c8-cbb6fb-640.webp",
+"710": "assets/img/plans/1c8-cbb6fb-710.webp"
+}
+},
+"/public/files/flats/7/a/2c1.png": {
+"w": 531,
+"h": 650,
+"files": {
+"531": "assets/img/plans/2c1-a201c1-531.webp"
+}
+},
+"/public/files/flats/7/a/2c10.png": {
+"w": 710,
+"h": 593,
+"files": {
+"640": "assets/img/plans/2c10-0cafe9-640.webp",
+"710": "assets/img/plans/2c10-0cafe9-710.webp"
+}
+},
+"/public/files/flats/7/a/2c10_.png": {
+"w": 710,
+"h": 621,
+"files": {
+"640": "assets/img/plans/2c10-efcf48-640.webp",
+"710": "assets/img/plans/2c10-efcf48-710.webp"
+}
+},
+"/public/files/flats/7/a/2c11_1.png": {
+"w": 477,
+"h": 650,
+"files": {
+"477": "assets/img/plans/2c11-1-acce21-477.webp"
+}
+},
+"/public/files/flats/7/a/2c12_1.png": {
+"w": 502,
+"h": 650,
+"files": {
+"502": "assets/img/plans/2c12-1-13310a-502.webp"
+}
+},
+"/public/files/flats/7/a/2c2_new.png": {
+"w": 705,
+"h": 650,
+"files": {
+"640": "assets/img/plans/2c2-new-1824d4-640.webp",
+"705": "assets/img/plans/2c2-new-1824d4-705.webp"
+}
+},
+"/public/files/flats/7/a/2c3.png": {
+"w": 710,
+"h": 594,
+"files": {
+"640": "assets/img/plans/2c3-9f2d85-640.webp",
+"710": "assets/img/plans/2c3-9f2d85-710.webp"
+}
+},
+"/public/files/flats/7/a/2c3_.png": {
+"w": 710,
+"h": 618,
+"files": {
+"640": "assets/img/plans/2c3-9b250c-640.webp",
+"710": "assets/img/plans/2c3-9b250c-710.webp"
+}
+},
+"/public/files/flats/7/a/2c9.png": {
+"w": 710,
+"h": 595,
+"files": {
+"640": "assets/img/plans/2c9-3b7d9c-640.webp",
+"710": "assets/img/plans/2c9-3b7d9c-710.webp"
+}
+},
+"/public/files/flats/7/a/2c9_.png": {
+"w": 710,
+"h": 623,
+"files": {
+"640": "assets/img/plans/2c9-421605-640.webp",
+"710": "assets/img/plans/2c9-421605-710.webp"
+}
+},
+"/public/files/flats/7/a/2с4.png": {
+"w": 710,
+"h": 626,
+"files": {
+"640": "assets/img/plans/2-4-5bb858-640.webp",
+"710": "assets/img/plans/2-4-5bb858-710.webp"
+}
+},
+"/public/files/flats/7/a/2с5.png": {
+"w": 710,
+"h": 624,
+"files": {
+"640": "assets/img/plans/2-5-f852ae-640.webp",
+"710": "assets/img/plans/2-5-f852ae-710.webp"
+}
+},
+"/public/files/flats/7/a/3c1.png": {
+"w": 710,
+"h": 485,
+"files": {
+"640": "assets/img/plans/3c1-e8db89-640.webp",
+"710": "assets/img/plans/3c1-e8db89-710.webp"
+}
+},
+"/public/files/flats/7/a/3c1_.png": {
+"w": 710,
+"h": 478,
+"files": {
+"640": "assets/img/plans/3c1-2cb51e-640.webp",
+"710": "assets/img/plans/3c1-2cb51e-710.webp"
+}
+},
+"/public/files/flats/7/a/3c3_1.png": {
+"w": 703,
+"h": 650,
+"files": {
+"640": "assets/img/plans/3c3-1-7c18cd-640.webp",
+"703": "assets/img/plans/3c3-1-7c18cd-703.webp"
+}
+},
+"/public/files/flats/7/a/3с4_1.png": {
+"w": 710,
+"h": 625,
+"files": {
+"640": "assets/img/plans/3-4-1-b8db09-640.webp",
+"710": "assets/img/plans/3-4-1-b8db09-710.webp"
+}
+},
+"/public/files/flats/7/a/3с5_1.png": {
+"w": 501,
+"h": 649,
+"files": {
+"501": "assets/img/plans/3-5-1-fd2c00-501.webp"
+}
+},
+"/public/files/flats/7/a/4с1_1.png": {
+"w": 708,
+"h": 623,
+"files": {
+"640": "assets/img/plans/4-1-1-258a33-640.webp",
+"708": "assets/img/plans/4-1-1-258a33-708.webp"
+}
+},
+"/public/files/flats/7/a/floor_11_13.png": {
+"w": 945,
+"h": 480,
+"files": {
+"945": "assets/img/plans/floor-11-13-eae40b-945.webp"
+}
+},
+"/public/files/flats/7/a/floor_14_20.png": {
+"w": 956,
+"h": 479,
+"files": {
+"956": "assets/img/plans/floor-14-20-18dc41-956.webp"
+}
+},
+"/public/files/flats/7/a/floor_2.png": {
+"w": 946,
+"h": 480,
+"files": {
+"946": "assets/img/plans/floor-2-2c234f-946.webp"
+}
+},
+"/public/files/flats/7/a/floor_24.png": {
+"w": 965,
+"h": 480,
+"files": {
+"965": "assets/img/plans/floor-24-06c7fa-965.webp"
+}
+},
+"/public/files/flats/7/a/floor_25.png": {
+"w": 960,
+"h": 480,
+"files": {
+"960": "assets/img/plans/floor-25-f97ff1-960.webp"
+}
+},
+"/public/files/flats/7/a/floor_3_4.png": {
+"w": 963,
+"h": 480,
+"files": {
+"963": "assets/img/plans/floor-3-4-04d489-963.webp"
+}
+},
+"/public/files/flats/7/a/floor_5_7.png": {
+"w": 945,
+"h": 480,
+"files": {
+"945": "assets/img/plans/floor-5-7-5fc00d-945.webp"
+}
+},
+"/public/files/flats/7/a/floor_8.png": {
+"w": 957,
+"h": 480,
+"files": {
+"957": "assets/img/plans/floor-8-03c383-957.webp"
+}
+},
+"/public/files/flats/7/a/floor_9_10_15_16_21_23.png": {
+"w": 944,
+"h": 479,
+"files": {
+"944": "assets/img/plans/floor-9-10-15-16-21-23-990de5-944.webp"
+}
+},
+"/public/files/flats/7/b/1c4.png": {
+"w": 478,
+"h": 650,
+"files": {
+"478": "assets/img/plans/1c4-5674ed-478.webp"
+}
+},
+"/public/files/flats/7/b/1c5.png": {
+"w": 480,
+"h": 650,
+"files": {
+"480": "assets/img/plans/1c5-722b01-480.webp"
+}
+},
+"/public/files/flats/7/b/1c6.png": {
+"w": 496,
+"h": 647,
+"files": {
+"496": "assets/img/plans/1c6-d9caab-496.webp"
+}
+},
+"/public/files/flats/7/b/1c6_.png": {
+"w": 349,
+"h": 649,
+"files": {
+"349": "assets/img/plans/1c6-4a7178-349.webp"
+}
+},
+"/public/files/flats/7/b/1c7.png": {
+"w": 498,
+"h": 649,
+"files": {
+"498": "assets/img/plans/1c7-f6165b-498.webp"
+}
+},
+"/public/files/flats/7/b/1c7_.png": {
+"w": 350,
+"h": 650,
+"files": {
+"350": "assets/img/plans/1c7-3e37f4-350.webp"
+}
+},
+"/public/files/flats/7/b/2c6.png": {
+"w": 700,
+"h": 650,
+"files": {
+"640": "assets/img/plans/2c6-e3e3f4-640.webp",
+"700": "assets/img/plans/2c6-e3e3f4-700.webp"
+}
+},
+"/public/files/flats/7/b/2c7.png": {
+"w": 710,
+"h": 582,
+"files": {
+"640": "assets/img/plans/2c7-67b9cb-640.webp",
+"710": "assets/img/plans/2c7-67b9cb-710.webp"
+}
+},
+"/public/files/flats/7/b/2c8.png": {
+"w": 710,
+"h": 625,
+"files": {
+"640": "assets/img/plans/2c8-143e18-640.webp",
+"710": "assets/img/plans/2c8-143e18-710.webp"
+}
+},
+"/public/files/flats/7/b/2c8_.png": {
+"w": 631,
+"h": 647,
+"files": {
+"631": "assets/img/plans/2c8-ff3c01-631.webp"
+}
+},
+"/public/files/flats/7/b/3c2.png": {
+"w": 704,
+"h": 650,
+"files": {
+"640": "assets/img/plans/3c2-549ccf-640.webp",
+"704": "assets/img/plans/3c2-549ccf-704.webp"
+}
+},
+"/public/files/flats/7/b/3c2_.png": {
+"w": 542,
+"h": 650,
+"files": {
+"542": "assets/img/plans/3c2-937fb6-542.webp"
+}
+},
+"/public/files/flats/7/b/floor_2.png": {
+"w": 888,
+"h": 479,
+"files": {
+"888": "assets/img/plans/floor-2-cff01e-888.webp"
+}
+},
+"/public/files/flats/7/b/floor_3_23.png": {
+"w": 781,
+"h": 480,
+"files": {
+"781": "assets/img/plans/floor-3-23-67319e-781.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1703.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1703-f4cf7b-480.webp",
+"960": "assets/img/maket/mg-1703-f4cf7b-960.webp",
+"1600": "assets/img/maket/mg-1703-f4cf7b-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1705.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1705-82bafe-480.webp",
+"960": "assets/img/maket/mg-1705-82bafe-960.webp",
+"1600": "assets/img/maket/mg-1705-82bafe-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1706.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1706-558030-480.webp",
+"960": "assets/img/maket/mg-1706-558030-960.webp",
+"1600": "assets/img/maket/mg-1706-558030-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1708.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1708-971e68-480.webp",
+"960": "assets/img/maket/mg-1708-971e68-960.webp",
+"1600": "assets/img/maket/mg-1708-971e68-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1717.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1717-9a80bf-480.webp",
+"960": "assets/img/maket/mg-1717-9a80bf-960.webp",
+"1600": "assets/img/maket/mg-1717-9a80bf-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1722.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1722-42e3cd-480.webp",
+"960": "assets/img/maket/mg-1722-42e3cd-960.webp",
+"1600": "assets/img/maket/mg-1722-42e3cd-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1730.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1730-c5d57a-480.webp",
+"960": "assets/img/maket/mg-1730-c5d57a-960.webp",
+"1600": "assets/img/maket/mg-1730-c5d57a-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1741.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1741-ae2465-480.webp",
+"960": "assets/img/maket/mg-1741-ae2465-960.webp",
+"1600": "assets/img/maket/mg-1741-ae2465-1600.webp"
+}
+},
+"/public/files/gallery/maket/_MG_1772.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/maket/mg-1772-a61183-480.webp",
+"960": "assets/img/maket/mg-1772-a61183-960.webp",
+"1600": "assets/img/maket/mg-1772-a61183-1600.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_1775_1_.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/dsc-1775-1-a823ee-480.webp",
+"960": "assets/img/realized/dsc-1775-1-a823ee-960.webp",
+"1440": "assets/img/realized/dsc-1775-1-a823ee-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4440.jpg": {
+"w": 5589,
+"h": 3731,
+"files": {
+"480": "assets/img/realized/dsc-4440-e66997-480.webp",
+"960": "assets/img/realized/dsc-4440-e66997-960.webp",
+"1440": "assets/img/realized/dsc-4440-e66997-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4441.jpg": {
+"w": 5852,
+"h": 3907,
+"files": {
+"480": "assets/img/realized/dsc-4441-0d9b3b-480.webp",
+"960": "assets/img/realized/dsc-4441-0d9b3b-960.webp",
+"1440": "assets/img/realized/dsc-4441-0d9b3b-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4461.jpg": {
+"w": 5496,
+"h": 3669,
+"files": {
+"480": "assets/img/realized/dsc-4461-e76f49-480.webp",
+"960": "assets/img/realized/dsc-4461-e76f49-960.webp",
+"1440": "assets/img/realized/dsc-4461-e76f49-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4464.jpg": {
+"w": 5503,
+"h": 3674,
+"files": {
+"480": "assets/img/realized/dsc-4464-6aebf2-480.webp",
+"960": "assets/img/realized/dsc-4464-6aebf2-960.webp",
+"1440": "assets/img/realized/dsc-4464-6aebf2-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4554.jpg": {
+"w": 3728,
+"h": 5585,
+"files": {
+"480": "assets/img/realized/dsc-4554-7aee64-480.webp",
+"960": "assets/img/realized/dsc-4554-7aee64-960.webp",
+"1440": "assets/img/realized/dsc-4554-7aee64-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4564.jpg": {
+"w": 3644,
+"h": 5459,
+"files": {
+"480": "assets/img/realized/dsc-4564-cd1ee5-480.webp",
+"960": "assets/img/realized/dsc-4564-cd1ee5-960.webp",
+"1440": "assets/img/realized/dsc-4564-cd1ee5-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4783.jpg": {
+"w": 6016,
+"h": 4016,
+"files": {
+"480": "assets/img/realized/dsc-4783-aa03c1-480.webp",
+"960": "assets/img/realized/dsc-4783-aa03c1-960.webp",
+"1440": "assets/img/realized/dsc-4783-aa03c1-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4786.jpg": {
+"w": 5497,
+"h": 3670,
+"files": {
+"480": "assets/img/realized/dsc-4786-cbbda4-480.webp",
+"960": "assets/img/realized/dsc-4786-cbbda4-960.webp",
+"1440": "assets/img/realized/dsc-4786-cbbda4-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4789.jpg": {
+"w": 5242,
+"h": 3499,
+"files": {
+"480": "assets/img/realized/dsc-4789-5c7dd2-480.webp",
+"960": "assets/img/realized/dsc-4789-5c7dd2-960.webp",
+"1440": "assets/img/realized/dsc-4789-5c7dd2-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4805.jpg": {
+"w": 5874,
+"h": 3921,
+"files": {
+"480": "assets/img/realized/dsc-4805-c9c9ea-480.webp",
+"960": "assets/img/realized/dsc-4805-c9c9ea-960.webp",
+"1440": "assets/img/realized/dsc-4805-c9c9ea-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4825.jpg": {
+"w": 3993,
+"h": 5982,
+"files": {
+"480": "assets/img/realized/dsc-4825-9903cb-480.webp",
+"960": "assets/img/realized/dsc-4825-9903cb-960.webp",
+"1440": "assets/img/realized/dsc-4825-9903cb-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4848.jpg": {
+"w": 3628,
+"h": 5435,
+"files": {
+"480": "assets/img/realized/dsc-4848-6cdb00-480.webp",
+"960": "assets/img/realized/dsc-4848-6cdb00-960.webp",
+"1440": "assets/img/realized/dsc-4848-6cdb00-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4858.jpg": {
+"w": 5864,
+"h": 3915,
+"files": {
+"480": "assets/img/realized/dsc-4858-ca0418-480.webp",
+"960": "assets/img/realized/dsc-4858-ca0418-960.webp",
+"1440": "assets/img/realized/dsc-4858-ca0418-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4859.jpg": {
+"w": 3356,
+"h": 5027,
+"files": {
+"480": "assets/img/realized/dsc-4859-8b62bb-480.webp",
+"960": "assets/img/realized/dsc-4859-8b62bb-960.webp",
+"1440": "assets/img/realized/dsc-4859-8b62bb-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4862.jpg": {
+"w": 3967,
+"h": 5942,
+"files": {
+"480": "assets/img/realized/dsc-4862-1da39d-480.webp",
+"960": "assets/img/realized/dsc-4862-1da39d-960.webp",
+"1440": "assets/img/realized/dsc-4862-1da39d-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4865.jpg": {
+"w": 4007,
+"h": 6003,
+"files": {
+"480": "assets/img/realized/dsc-4865-08db1a-480.webp",
+"960": "assets/img/realized/dsc-4865-08db1a-960.webp",
+"1440": "assets/img/realized/dsc-4865-08db1a-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4867.jpg": {
+"w": 3942,
+"h": 5905,
+"files": {
+"480": "assets/img/realized/dsc-4867-3f9656-480.webp",
+"960": "assets/img/realized/dsc-4867-3f9656-960.webp",
+"1440": "assets/img/realized/dsc-4867-3f9656-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4871.jpg": {
+"w": 5764,
+"h": 3848,
+"files": {
+"480": "assets/img/realized/dsc-4871-116dc8-480.webp",
+"960": "assets/img/realized/dsc-4871-116dc8-960.webp",
+"1440": "assets/img/realized/dsc-4871-116dc8-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_4878.jpg": {
+"w": 5742,
+"h": 3833,
+"files": {
+"480": "assets/img/realized/dsc-4878-035267-480.webp",
+"960": "assets/img/realized/dsc-4878-035267-960.webp",
+"1440": "assets/img/realized/dsc-4878-035267-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_6677_HDR_1_.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/dsc-6677-hdr-1-21aa90-480.webp",
+"960": "assets/img/realized/dsc-6677-hdr-1-21aa90-960.webp",
+"1440": "assets/img/realized/dsc-6677-hdr-1-21aa90-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_6686_1_.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/dsc-6686-1-d84581-480.webp",
+"960": "assets/img/realized/dsc-6686-1-d84581-960.webp",
+"1440": "assets/img/realized/dsc-6686-1-d84581-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_6703_HDR_2_.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/dsc-6703-hdr-2-84ec28-480.webp",
+"960": "assets/img/realized/dsc-6703-hdr-2-84ec28-960.webp",
+"1440": "assets/img/realized/dsc-6703-hdr-2-84ec28-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/DSC_9428_HDR_1_.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/dsc-9428-hdr-1-564eaf-480.webp",
+"960": "assets/img/realized/dsc-9428-hdr-1-564eaf-960.webp",
+"1440": "assets/img/realized/dsc-9428-hdr-1-564eaf-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1330.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1330-219912-480.webp",
+"960": "assets/img/realized/mg-1330-219912-960.webp",
+"1440": "assets/img/realized/mg-1330-219912-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1332.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1332-d6511d-480.webp",
+"960": "assets/img/realized/mg-1332-d6511d-960.webp",
+"1440": "assets/img/realized/mg-1332-d6511d-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1338.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1338-ce28db-480.webp",
+"960": "assets/img/realized/mg-1338-ce28db-960.webp",
+"1440": "assets/img/realized/mg-1338-ce28db-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1347.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1347-f2e86c-480.webp",
+"960": "assets/img/realized/mg-1347-f2e86c-960.webp",
+"1440": "assets/img/realized/mg-1347-f2e86c-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1383.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1383-6e2043-480.webp",
+"960": "assets/img/realized/mg-1383-6e2043-960.webp",
+"1440": "assets/img/realized/mg-1383-6e2043-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_1800.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-1800-c66622-480.webp",
+"960": "assets/img/realized/mg-1800-c66622-960.webp",
+"1440": "assets/img/realized/mg-1800-c66622-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_3534.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-3534-46f3f9-480.webp",
+"960": "assets/img/realized/mg-3534-46f3f9-960.webp",
+"1440": "assets/img/realized/mg-3534-46f3f9-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_3557.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-3557-174f2d-480.webp",
+"960": "assets/img/realized/mg-3557-174f2d-960.webp",
+"1440": "assets/img/realized/mg-3557-174f2d-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5673.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-5673-4276f1-480.webp",
+"960": "assets/img/realized/mg-5673-4276f1-960.webp",
+"1440": "assets/img/realized/mg-5673-4276f1-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5694.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-5694-13cabd-480.webp",
+"960": "assets/img/realized/mg-5694-13cabd-960.webp",
+"1440": "assets/img/realized/mg-5694-13cabd-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5700_basIP.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/mg-5700-basip-7d78f4-480.webp",
+"960": "assets/img/realized/mg-5700-basip-7d78f4-960.webp",
+"1440": "assets/img/realized/mg-5700-basip-7d78f4-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5957.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-5957-f13985-480.webp",
+"960": "assets/img/realized/mg-5957-f13985-960.webp",
+"1440": "assets/img/realized/mg-5957-f13985-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5964.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"480": "assets/img/realized/mg-5964-f312d7-480.webp",
+"960": "assets/img/realized/mg-5964-f312d7-960.webp",
+"1280": "assets/img/realized/mg-5964-f312d7-1280.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5988.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"480": "assets/img/realized/mg-5988-d975f5-480.webp",
+"960": "assets/img/realized/mg-5988-d975f5-960.webp",
+"1280": "assets/img/realized/mg-5988-d975f5-1280.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_5991.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"480": "assets/img/realized/mg-5991-df34d8-480.webp",
+"960": "assets/img/realized/mg-5991-df34d8-960.webp",
+"1440": "assets/img/realized/mg-5991-df34d8-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_6015.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"480": "assets/img/realized/mg-6015-81cdbf-480.webp",
+"960": "assets/img/realized/mg-6015-81cdbf-960.webp",
+"1280": "assets/img/realized/mg-6015-81cdbf-1280.webp"
+}
+},
+"/public/files/gallery/realizovano/_MG_9153.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/mg-9153-966141-480.webp",
+"960": "assets/img/realized/mg-9153-966141-960.webp",
+"1440": "assets/img/realized/mg-9153-966141-1440.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/07C9D6DC_6B56_4C45_B168_2CE2FB58.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/07c9d6dc-6b56-4c45-b168-2ce2fb58-49b153-480.webp",
+"810": "assets/img/realized/07c9d6dc-6b56-4c45-b168-2ce2fb58-49b153-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/10770C01_EBAE_4523_9F74_7E4E04F4.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/10770c01-ebae-4523-9f74-7e4e04f4-e3ea4f-480.webp",
+"810": "assets/img/realized/10770c01-ebae-4523-9f74-7e4e04f4-e3ea4f-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/117EC0E8_D2D0_493C_A58F_28CAD0C9.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/117ec0e8-d2d0-493c-a58f-28cad0c9-048306-480.webp",
+"810": "assets/img/realized/117ec0e8-d2d0-493c-a58f-28cad0c9-048306-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/13CA3B48_0BA9_46B7_AED3_EB60B89A.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/13ca3b48-0ba9-46b7-aed3-eb60b89a-648ab6-480.webp",
+"810": "assets/img/realized/13ca3b48-0ba9-46b7-aed3-eb60b89a-648ab6-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/1B987357_2C97_4322_BB3C_E501B76D.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/1b987357-2c97-4322-bb3c-e501b76d-4d2d8b-480.webp",
+"810": "assets/img/realized/1b987357-2c97-4322-bb3c-e501b76d-4d2d8b-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/528D9A80_2302_4719_BA6F_5F96A19D.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/528d9a80-2302-4719-ba6f-5f96a19d-d32962-480.webp",
+"810": "assets/img/realized/528d9a80-2302-4719-ba6f-5f96a19d-d32962-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/58E623E4_C01D_4FC8_ABCF_64C5DD21.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/58e623e4-c01d-4fc8-abcf-64c5dd21-877bdd-480.webp",
+"810": "assets/img/realized/58e623e4-c01d-4fc8-abcf-64c5dd21-877bdd-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/62E4E648_A104_4A58_B787_1C7CFB04.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/62e4e648-a104-4a58-b787-1c7cfb04-f5560b-480.webp",
+"810": "assets/img/realized/62e4e648-a104-4a58-b787-1c7cfb04-f5560b-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/7EE9BF19_DFA0_49DE_A591_10F6210C.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/7ee9bf19-dfa0-49de-a591-10f6210c-20275d-480.webp",
+"810": "assets/img/realized/7ee9bf19-dfa0-49de-a591-10f6210c-20275d-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/83D3B99C_48FA_43C2_B522_C392A0BD.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/83d3b99c-48fa-43c2-b522-c392a0bd-29cd05-480.webp",
+"810": "assets/img/realized/83d3b99c-48fa-43c2-b522-c392a0bd-29cd05-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/A15E83E6_A73F_40ED_9BF5_D95AA17F.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/a15e83e6-a73f-40ed-9bf5-d95aa17f-ebdc23-480.webp",
+"810": "assets/img/realized/a15e83e6-a73f-40ed-9bf5-d95aa17f-ebdc23-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/EFCDF8F4_2F67_41C6_BBDA_C20C956B.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/efcdf8f4-2f67-41c6-bbda-c20c956b-eeecbf-480.webp",
+"810": "assets/img/realized/efcdf8f4-2f67-41c6-bbda-c20c956b-eeecbf-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/F7FB0D36_0BC6_4DF9_A7FB_25B0F53D.jpeg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/f7fb0d36-0bc6-4df9-a7fb-25b0f53d-1d0214-480.webp",
+"810": "assets/img/realized/f7fb0d36-0bc6-4df9-a7fb-25b0f53d-1d0214-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/IMG_4014.jpg": {
+"w": 810,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/img-4014-433758-480.webp",
+"810": "assets/img/realized/img-4014-433758-810.webp"
+}
+},
+"/public/files/gallery/realizovano/new_realizovano/IMG_4016.jpg": {
+"w": 809,
+"h": 1080,
+"files": {
+"480": "assets/img/realized/img-4016-feb136-480.webp",
+"809": "assets/img/realized/img-4016-feb136-809.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4899.jpg": {
+"w": 721,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4899-564828-480.webp",
+"721": "assets/img/office/dsc-4899-564828-721.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4900.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4900-8da2b4-480.webp",
+"960": "assets/img/office/dsc-4900-8da2b4-960.webp",
+"1600": "assets/img/office/dsc-4900-8da2b4-1600.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4909.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4909-9659e9-480.webp",
+"960": "assets/img/office/dsc-4909-9659e9-960.webp",
+"1600": "assets/img/office/dsc-4909-9659e9-1600.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4918.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4918-bf0085-480.webp",
+"960": "assets/img/office/dsc-4918-bf0085-960.webp",
+"1600": "assets/img/office/dsc-4918-bf0085-1600.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4929.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4929-aab191-480.webp",
+"960": "assets/img/office/dsc-4929-aab191-960.webp",
+"1600": "assets/img/office/dsc-4929-aab191-1600.webp"
+}
+},
+"/public/files/gallery/sales_office/DSC_4932.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"480": "assets/img/office/dsc-4932-922742-480.webp",
+"960": "assets/img/office/dsc-4932-922742-960.webp",
+"1600": "assets/img/office/dsc-4932-922742-1600.webp"
+}
+},
+"/public/files/gallery/visual/01_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/01-min-e2eb0d-640.webp",
+"1280": "assets/img/visual/01-min-e2eb0d-1280.webp",
+"1920": "assets/img/visual/01-min-e2eb0d-1920.webp"
+}
+},
+"/public/files/gallery/visual/02_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/02-min-6c79f7-640.webp",
+"1280": "assets/img/visual/02-min-6c79f7-1280.webp",
+"1920": "assets/img/visual/02-min-6c79f7-1920.webp"
+}
+},
+"/public/files/gallery/visual/03_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/03-min-03b3fb-640.webp",
+"1280": "assets/img/visual/03-min-03b3fb-1280.webp",
+"1920": "assets/img/visual/03-min-03b3fb-1920.webp"
+}
+},
+"/public/files/gallery/visual/04_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/04-min-bfa130-640.webp",
+"1280": "assets/img/visual/04-min-bfa130-1280.webp",
+"1920": "assets/img/visual/04-min-bfa130-1920.webp"
+}
+},
+"/public/files/gallery/visual/05_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/05-min-4282d5-640.webp",
+"1280": "assets/img/visual/05-min-4282d5-1280.webp",
+"1920": "assets/img/visual/05-min-4282d5-1920.webp"
+}
+},
+"/public/files/gallery/visual/06_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/06-min-a0c250-640.webp",
+"1280": "assets/img/visual/06-min-a0c250-1280.webp",
+"1920": "assets/img/visual/06-min-a0c250-1920.webp"
+}
+},
+"/public/files/gallery/visual/08_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/08-min-713685-640.webp",
+"1280": "assets/img/visual/08-min-713685-1280.webp",
+"1920": "assets/img/visual/08-min-713685-1920.webp"
+}
+},
+"/public/files/gallery/visual/09_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/09-min-5b2a83-640.webp",
+"1280": "assets/img/visual/09-min-5b2a83-1280.webp",
+"1920": "assets/img/visual/09-min-5b2a83-1920.webp"
+}
+},
+"/public/files/gallery/visual/10_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/10-min-d9f68f-640.webp",
+"1280": "assets/img/visual/10-min-d9f68f-1280.webp",
+"1920": "assets/img/visual/10-min-d9f68f-1920.webp"
+}
+},
+"/public/files/gallery/visual/11_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/11-min-efcd43-640.webp",
+"1280": "assets/img/visual/11-min-efcd43-1280.webp",
+"1920": "assets/img/visual/11-min-efcd43-1920.webp"
+}
+},
+"/public/files/gallery/visual/12_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/12-min-47d70b-640.webp",
+"1280": "assets/img/visual/12-min-47d70b-1280.webp",
+"1920": "assets/img/visual/12-min-47d70b-1920.webp"
+}
+},
+"/public/files/gallery/visual/13_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/13-min-a65382-640.webp",
+"1280": "assets/img/visual/13-min-a65382-1280.webp",
+"1920": "assets/img/visual/13-min-a65382-1920.webp"
+}
+},
+"/public/files/gallery/visual/14_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/14-min-489a1f-640.webp",
+"1280": "assets/img/visual/14-min-489a1f-1280.webp",
+"1920": "assets/img/visual/14-min-489a1f-1920.webp"
+}
+},
+"/public/files/gallery/visual/15_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/15-min-6b4e6c-640.webp",
+"1280": "assets/img/visual/15-min-6b4e6c-1280.webp",
+"1920": "assets/img/visual/15-min-6b4e6c-1920.webp"
+}
+},
+"/public/files/gallery/visual/16_min.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/16-min-5e8776-640.webp",
+"1280": "assets/img/visual/16-min-5e8776-1280.webp",
+"1920": "assets/img/visual/16-min-5e8776-1920.webp"
+}
+},
+"/public/files/gallery/visual/IMG_2258.jpeg": {
+"w": 1920,
+"h": 1080,
+"files": {
+"640": "assets/img/visual/img-2258-541b08-640.webp",
+"1280": "assets/img/visual/img-2258-541b08-1280.webp",
+"1920": "assets/img/visual/img-2258-541b08-1920.webp"
+}
+},
+"/public/files/gallery/visual/IMG_2259.jpeg": {
+"w": 1920,
+"h": 1080,
+"files": {
+"640": "assets/img/visual/img-2259-d3f6b0-640.webp",
+"1280": "assets/img/visual/img-2259-d3f6b0-1280.webp",
+"1920": "assets/img/visual/img-2259-d3f6b0-1920.webp"
+}
+},
+"/public/files/gallery/visual/vis_1.jpg": {
+"w": 1920,
+"h": 980,
+"files": {
+"640": "assets/img/visual/vis-1-6b1194-640.webp",
+"1280": "assets/img/visual/vis-1-6b1194-1280.webp",
+"1920": "assets/img/visual/vis-1-6b1194-1920.webp"
+}
+},
+"/public/files/genplan/gen_new_min.png": {
+"w": 1212,
+"h": 1080,
+"files": {
+"800": "assets/img/genplan/gen-new-min-86426d-800.webp",
+"1212": "assets/img/genplan/gen-new-min-86426d-1212.webp"
+}
+},
+"/public/files/genplan/gen_new_sm_min_nw.png": {
+"w": 1088,
+"h": 969,
+"files": {
+"800": "assets/img/genplan/gen-new-sm-min-nw-94ab04-800.webp",
+"1088": "assets/img/genplan/gen-new-sm-min-nw-94ab04-1088.webp"
+}
+},
+"/public/files/hid_bud/2019_10/Д_17.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/17-a34c80-400.webp",
+"1024": "assets/img/construction/17-a34c80-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_10/Д_22.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/22-3af984-400.webp",
+"1024": "assets/img/construction/22-3af984-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_10/Д_5.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/5-7d0eef-400.webp",
+"1024": "assets/img/construction/5-7d0eef-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_11/Г_13.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/13-02036c-400.webp",
+"1024": "assets/img/construction/13-02036c-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_11/Г_17.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/17-5f36d1-400.webp",
+"1024": "assets/img/construction/17-5f36d1-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_11/Г_26.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/26-b0ae8c-400.webp",
+"1024": "assets/img/construction/26-b0ae8c-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_12/Д_16_of_30_.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/16-of-30-4221ee-400.webp",
+"1024": "assets/img/construction/16-of-30-4221ee-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_12/Д_20_of_30_.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/20-of-30-c1ad5d-400.webp",
+"1024": "assets/img/construction/20-of-30-c1ad5d-1024.webp"
+}
+},
+"/public/files/hid_bud/2019_12/Д_4_of_30_.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/4-of-30-75d2db-400.webp",
+"1024": "assets/img/construction/4-of-30-75d2db-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/01/Д19.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/19-92c705-400.webp",
+"1024": "assets/img/construction/19-92c705-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/01/Д25.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/25-386fb3-400.webp",
+"1024": "assets/img/construction/25-386fb3-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/01/Д36.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/36-131d18-400.webp",
+"1024": "assets/img/construction/36-131d18-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/02/_MG_9542.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9542-b3b83e-400.webp",
+"1024": "assets/img/construction/mg-9542-b3b83e-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/02/_MG_9554.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9554-8c0e87-400.webp",
+"1024": "assets/img/construction/mg-9554-8c0e87-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/02/_MG_9573.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9573-22ae3f-400.webp",
+"1024": "assets/img/construction/mg-9573-22ae3f-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/03/Д_16.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/16-d2a53c-400.webp",
+"1024": "assets/img/construction/16-d2a53c-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/03/Д_28.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/28-6240e1-400.webp",
+"1024": "assets/img/construction/28-6240e1-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/03/Д_40.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/40-da0ded-400.webp",
+"1024": "assets/img/construction/40-da0ded-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/04/_MG_0639_8.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0639-8-382ef7-400.webp",
+"1024": "assets/img/construction/mg-0639-8-382ef7-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/04/_MG_0649_18.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0649-18-cfdcc6-400.webp",
+"1024": "assets/img/construction/mg-0649-18-cfdcc6-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/04/_MG_0672_41.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0672-41-2c948a-400.webp",
+"1024": "assets/img/construction/mg-0672-41-2c948a-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/05/_MG_1097.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1097-e08fe7-400.webp",
+"1024": "assets/img/construction/mg-1097-e08fe7-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/05/_MG_1115.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1115-0fa833-400.webp",
+"1024": "assets/img/construction/mg-1115-0fa833-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/05/_MG_1120.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1120-90b613-400.webp",
+"1024": "assets/img/construction/mg-1120-90b613-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/06/_MG_1593.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1593-7534d7-400.webp",
+"1024": "assets/img/construction/mg-1593-7534d7-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/06/_MG_1604.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1604-d79892-400.webp",
+"1024": "assets/img/construction/mg-1604-d79892-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/06/_MG_1622.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1622-83ad50-400.webp",
+"1024": "assets/img/construction/mg-1622-83ad50-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/07/_MG_2040.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-2040-3eede8-400.webp",
+"1024": "assets/img/construction/mg-2040-3eede8-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/07/_MG_2053.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-2053-6328b0-400.webp",
+"1024": "assets/img/construction/mg-2053-6328b0-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/07/_MG_2076.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-2076-29689a-400.webp",
+"1024": "assets/img/construction/mg-2076-29689a-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/08/DSC02482.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc02482-a6aca0-400.webp",
+"1024": "assets/img/construction/dsc02482-a6aca0-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/08/DSC02680.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc02680-512604-400.webp",
+"1024": "assets/img/construction/dsc02680-512604-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/08/DSC02681.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc02681-daa66b-400.webp",
+"1024": "assets/img/construction/dsc02681-daa66b-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/10/DSC06151_1920_min.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc06151-1920-min-e6e2a4-400.webp",
+"1024": "assets/img/construction/dsc06151-1920-min-e6e2a4-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/10/DSC06220_1920_min.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc06220-1920-min-bf69e4-400.webp",
+"1024": "assets/img/construction/dsc06220-1920-min-bf69e4-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/10/DSC06261_1920_min.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc06261-1920-min-79d5dd-400.webp",
+"1024": "assets/img/construction/dsc06261-1920-min-79d5dd-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/11/11_2/_MG_8952.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-8952-ccc1a3-400.webp",
+"1024": "assets/img/construction/mg-8952-ccc1a3-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/11/11_2/_MG_8973.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-8973-4a3a76-400.webp",
+"1024": "assets/img/construction/mg-8973-4a3a76-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/11/11_2/_MG_9000.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9000-94d2b5-400.webp",
+"1024": "assets/img/construction/mg-9000-94d2b5-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/12/_MG_3367.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3367-5820d5-400.webp",
+"1024": "assets/img/construction/mg-3367-5820d5-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/12/_MG_3395_HDR.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3395-hdr-b481a4-400.webp",
+"1024": "assets/img/construction/mg-3395-hdr-b481a4-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/12/_MG_3444.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3444-9c737b-400.webp",
+"1024": "assets/img/construction/mg-3444-9c737b-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/9/DSC04808_copy_min-Copy1.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc04808-copy-min-copy1-8d9c0a-400.webp",
+"1024": "assets/img/construction/dsc04808-copy-min-copy1-8d9c0a-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/9/DSC05194_copy.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc05194-copy-26b634-400.webp",
+"1024": "assets/img/construction/dsc05194-copy-26b634-1024.webp"
+}
+},
+"/public/files/hid_bud/2020/9/DSC05226_copy.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc05226-copy-9925e0-400.webp",
+"1024": "assets/img/construction/dsc05226-copy-9925e0-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/01/_MG_0565.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0565-96a46e-400.webp",
+"1024": "assets/img/construction/mg-0565-96a46e-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/01/_MG_0616.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0616-f82c97-400.webp",
+"1024": "assets/img/construction/mg-0616-f82c97-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/01/_MG_0635.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0635-f39336-400.webp",
+"1024": "assets/img/construction/mg-0635-f39336-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/02/Screenshot_2.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-2-abba8a-400.webp",
+"1024": "assets/img/construction/screenshot-2-abba8a-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/02/_MG_6292.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-6292-a47aac-400.webp",
+"1024": "assets/img/construction/mg-6292-a47aac-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/02/_MG_6358.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-6358-fd0451-400.webp",
+"1024": "assets/img/construction/mg-6358-fd0451-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/03/Screenshot_6.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-6-80ff54-400.webp",
+"1024": "assets/img/construction/screenshot-6-80ff54-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/03/_MG_0181.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0181-d927f9-400.webp",
+"1024": "assets/img/construction/mg-0181-d927f9-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/03/_MG_0202.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-0202-e7728e-400.webp",
+"1024": "assets/img/construction/mg-0202-e7728e-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/04/_MG_3325.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3325-166e51-400.webp",
+"1024": "assets/img/construction/mg-3325-166e51-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/04/_MG_3377.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3377-463b14-400.webp",
+"1024": "assets/img/construction/mg-3377-463b14-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/04/_MG_3416.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-3416-767ab2-400.webp",
+"1024": "assets/img/construction/mg-3416-767ab2-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/05/Screenshot_2.jpg": {
+"w": 1200,
+"h": 675,
+"files": {
+"400": "assets/img/construction/screenshot-2-5e7a3b-400.webp",
+"1024": "assets/img/construction/screenshot-2-5e7a3b-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/05/Screenshot_6.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-6-cb2117-400.webp",
+"1024": "assets/img/construction/screenshot-6-cb2117-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/05/_MG_9272.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9272-af09ec-400.webp",
+"1024": "assets/img/construction/mg-9272-af09ec-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/05/_MG_9296.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9296-7e4213-400.webp",
+"1024": "assets/img/construction/mg-9296-7e4213-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/06/Screenshot_4.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-4-1143c9-400.webp",
+"1024": "assets/img/construction/screenshot-4-1143c9-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/06/_MG_4634.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-4634-ccc6e9-400.webp",
+"1024": "assets/img/construction/mg-4634-ccc6e9-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/06/_MG_4740.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-4740-81066a-400.webp",
+"1024": "assets/img/construction/mg-4740-81066a-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/07/Screenshot_1.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-1-f1da6e-400.webp",
+"1024": "assets/img/construction/screenshot-1-f1da6e-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/07/Screenshot_13.jpg": {
+"w": 1199,
+"h": 629,
+"files": {
+"400": "assets/img/construction/screenshot-13-0ccd1f-400.webp",
+"1024": "assets/img/construction/screenshot-13-0ccd1f-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/07/_MG_1767.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1767-981da9-400.webp",
+"1024": "assets/img/construction/mg-1767-981da9-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/07/_MG_1835.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1835-7c564f-400.webp",
+"1024": "assets/img/construction/mg-1835-7c564f-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/08/Screenshot_4.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-4-044c96-400.webp",
+"1024": "assets/img/construction/screenshot-4-044c96-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/08/_MG_1885.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1885-f24e7f-400.webp",
+"1024": "assets/img/construction/mg-1885-f24e7f-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/08/_MG_1973.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1973-439294-400.webp",
+"1024": "assets/img/construction/mg-1973-439294-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/09/Screenshot_1.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"400": "assets/img/construction/screenshot-1-b31b00-400.webp",
+"1024": "assets/img/construction/screenshot-1-b31b00-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/09/_MG_8667.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-8667-ba2032-400.webp",
+"1024": "assets/img/construction/mg-8667-ba2032-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/09/_MG_8719.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-8719-30135f-400.webp",
+"1024": "assets/img/construction/mg-8719-30135f-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/10/Screenshot_3.jpg": {
+"w": 1200,
+"h": 631,
+"files": {
+"400": "assets/img/construction/screenshot-3-aa591d-400.webp",
+"1024": "assets/img/construction/screenshot-3-aa591d-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/10/_MG_2677.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-2677-888acc-400.webp",
+"1024": "assets/img/construction/mg-2677-888acc-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/10/_MG_2795.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-2795-d80f91-400.webp",
+"1024": "assets/img/construction/mg-2795-d80f91-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/11/_MG_1727.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1727-241385-400.webp",
+"1024": "assets/img/construction/mg-1727-241385-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/11/_MG_1811.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1811-191242-400.webp",
+"1024": "assets/img/construction/mg-1811-191242-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/11/_MG_1994.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-1994-8853cb-400.webp",
+"1024": "assets/img/construction/mg-1994-8853cb-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/12/_MG_4765.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-4765-61a789-400.webp",
+"1024": "assets/img/construction/mg-4765-61a789-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/12/_MG_4833.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-4833-aa4a80-400.webp",
+"1024": "assets/img/construction/mg-4833-aa4a80-1024.webp"
+}
+},
+"/public/files/hid_bud/2021/12/_MG_4878.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-4878-3ae04a-400.webp",
+"1024": "assets/img/construction/mg-4878-3ae04a-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/01/_MG_9051.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9051-c594b7-400.webp",
+"1024": "assets/img/construction/mg-9051-c594b7-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/01/_MG_9125.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9125-d2f237-400.webp",
+"1024": "assets/img/construction/mg-9125-d2f237-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/01/_MG_9183.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-9183-580df0-400.webp",
+"1024": "assets/img/construction/mg-9183-580df0-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/06/_MG_6928.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-6928-81dfbe-400.webp",
+"1024": "assets/img/construction/mg-6928-81dfbe-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/06/_MG_7065.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-7065-c60c95-400.webp",
+"1024": "assets/img/construction/mg-7065-c60c95-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/06/_MG_7097.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/mg-7097-a0ae41-400.webp",
+"1024": "assets/img/construction/mg-7097-a0ae41-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/10/_MG_9248.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9248-330dac-400.webp",
+"1024": "assets/img/construction/mg-9248-330dac-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/10/_MG_9376.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9376-af57c8-400.webp",
+"1024": "assets/img/construction/mg-9376-af57c8-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/10/_MG_9468.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9468-08523a-400.webp",
+"1024": "assets/img/construction/mg-9468-08523a-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/11/_MG_1070.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1070-e944c0-400.webp",
+"1024": "assets/img/construction/mg-1070-e944c0-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/11/_MG_1229.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1229-af9b16-400.webp",
+"1024": "assets/img/construction/mg-1229-af9b16-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/11/_MG_1241.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1241-8af99e-400.webp",
+"1024": "assets/img/construction/mg-1241-8af99e-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/12/_MG_1612.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1612-155afe-400.webp",
+"1024": "assets/img/construction/mg-1612-155afe-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/12/_MG_1630.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1630-5c7e24-400.webp",
+"1024": "assets/img/construction/mg-1630-5c7e24-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/12/_MG_1679.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-1679-32276d-400.webp",
+"1024": "assets/img/construction/mg-1679-32276d-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/7/_MG_1393.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1393-f3df23-400.webp",
+"1024": "assets/img/construction/mg-1393-f3df23-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/7/_MG_1481.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1481-725604-400.webp",
+"1024": "assets/img/construction/mg-1481-725604-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/7/_MG_1493.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1493-21a165-400.webp",
+"1024": "assets/img/construction/mg-1493-21a165-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/9/_MG_5550.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5550-ae7acc-400.webp",
+"1024": "assets/img/construction/mg-5550-ae7acc-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/9/_MG_5677.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5677-24ac31-400.webp",
+"1024": "assets/img/construction/mg-5677-24ac31-1024.webp"
+}
+},
+"/public/files/hid_bud/2022/9/_MG_5700.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5700-55c93c-400.webp",
+"1024": "assets/img/construction/mg-5700-55c93c-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/01/_MG_3906.jpg": {
+"w": 2400,
+"h": 1600,
+"files": {
+"400": "assets/img/construction/mg-3906-95f516-400.webp",
+"1024": "assets/img/construction/mg-3906-95f516-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/01/_MG_3911.jpg": {
+"w": 2400,
+"h": 1600,
+"files": {
+"400": "assets/img/construction/mg-3911-2c4f6a-400.webp",
+"1024": "assets/img/construction/mg-3911-2c4f6a-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/01/_MG_4006.jpg": {
+"w": 2400,
+"h": 1600,
+"files": {
+"400": "assets/img/construction/mg-4006-a6c43f-400.webp",
+"1024": "assets/img/construction/mg-4006-a6c43f-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/02/_MG_8886.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-8886-a83bdd-400.webp",
+"1024": "assets/img/construction/mg-8886-a83bdd-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/02/_MG_8967.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-8967-f7e09e-400.webp",
+"1024": "assets/img/construction/mg-8967-f7e09e-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/02/_MG_9033.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9033-1ad816-400.webp",
+"1024": "assets/img/construction/mg-9033-1ad816-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/03/_MG_9813.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9813-84507f-400.webp",
+"1024": "assets/img/construction/mg-9813-84507f-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/03/_MG_9846.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9846-78a479-400.webp",
+"1024": "assets/img/construction/mg-9846-78a479-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/03/_MG_9899.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9899-a3a0d7-400.webp",
+"1024": "assets/img/construction/mg-9899-a3a0d7-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/03/_MG_9943.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-9943-a57589-400.webp",
+"1024": "assets/img/construction/mg-9943-a57589-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/04/_MG_1745.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1745-137de9-400.webp",
+"1024": "assets/img/construction/mg-1745-137de9-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/04/_MG_1824.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1824-e6dd91-400.webp",
+"1024": "assets/img/construction/mg-1824-e6dd91-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/04/_MG_1880.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-1880-718791-400.webp",
+"1024": "assets/img/construction/mg-1880-718791-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/05/_MG_5407.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5407-ce66e1-400.webp",
+"1024": "assets/img/construction/mg-5407-ce66e1-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/05/_MG_5425.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5425-eeae2f-400.webp",
+"1024": "assets/img/construction/mg-5425-eeae2f-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/05/_MG_5456.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-5456-29ba48-400.webp",
+"1024": "assets/img/construction/mg-5456-29ba48-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/06/_MG_9075.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9075-c14559-400.webp",
+"1024": "assets/img/construction/mg-9075-c14559-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/06/_MG_9120.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9120-56fc27-400.webp",
+"1024": "assets/img/construction/mg-9120-56fc27-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/06/_MG_9127.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9127-e0829a-400.webp",
+"1024": "assets/img/construction/mg-9127-e0829a-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/06/_MG_9175.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-9175-2f81b0-400.webp",
+"1024": "assets/img/construction/mg-9175-2f81b0-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/07/_MG_9426.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9426-535fee-400.webp",
+"1024": "assets/img/construction/mg-9426-535fee-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/07/_MG_9474.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9474-b91274-400.webp",
+"1024": "assets/img/construction/mg-9474-b91274-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/07/_MG_9506.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-9506-6c5a74-400.webp",
+"1024": "assets/img/construction/mg-9506-6c5a74-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/08/_MG_3351.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-3351-e57638-400.webp",
+"1024": "assets/img/construction/mg-3351-e57638-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/08/_MG_3408.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-3408-938b18-400.webp",
+"1024": "assets/img/construction/mg-3408-938b18-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/08/_MG_3463.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-3463-5b631f-400.webp",
+"1024": "assets/img/construction/mg-3463-5b631f-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/08/_MG_3473.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-3473-212d41-400.webp",
+"1024": "assets/img/construction/mg-3473-212d41-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/09/_MG_4870.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-4870-96367d-400.webp",
+"1024": "assets/img/construction/mg-4870-96367d-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/09/_MG_4890.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-4890-cc0b0b-400.webp",
+"1024": "assets/img/construction/mg-4890-cc0b0b-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/09/_MG_4905.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-4905-d44122-400.webp",
+"1024": "assets/img/construction/mg-4905-d44122-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/09/_MG_4930.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-4930-fa867f-400.webp",
+"1024": "assets/img/construction/mg-4930-fa867f-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/10/_MG_5886.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5886-1ae4da-400.webp",
+"1024": "assets/img/construction/mg-5886-1ae4da-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/10/_MG_5899.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5899-e51aa4-400.webp",
+"1024": "assets/img/construction/mg-5899-e51aa4-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/10/_MG_5926.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-5926-f470cb-400.webp",
+"1024": "assets/img/construction/mg-5926-f470cb-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/11/_MG_6186.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6186-00d556-400.webp",
+"1024": "assets/img/construction/mg-6186-00d556-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/11/_MG_6219.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6219-3ca829-400.webp",
+"1024": "assets/img/construction/mg-6219-3ca829-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/11/_MG_6244.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6244-949853-400.webp",
+"1024": "assets/img/construction/mg-6244-949853-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/11/_MG_6249.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-6249-0e2e33-400.webp",
+"1024": "assets/img/construction/mg-6249-0e2e33-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/12/_MG_6495.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-6495-661694-400.webp",
+"1024": "assets/img/construction/mg-6495-661694-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/12/_MG_6532.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6532-dff171-400.webp",
+"1024": "assets/img/construction/mg-6532-dff171-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/12/_MG_6573.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6573-c4fbd4-400.webp",
+"1024": "assets/img/construction/mg-6573-c4fbd4-1024.webp"
+}
+},
+"/public/files/hid_bud/2023/12/_MG_6578.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-6578-7bd630-400.webp",
+"1024": "assets/img/construction/mg-6578-7bd630-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/01/_MG_7367.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7367-521957-400.webp",
+"1024": "assets/img/construction/mg-7367-521957-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/01/_MG_7382.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7382-9689fc-400.webp",
+"1024": "assets/img/construction/mg-7382-9689fc-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/01/_MG_7403.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7403-742041-400.webp",
+"1024": "assets/img/construction/mg-7403-742041-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/01/_MG_7406.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7406-ba1e70-400.webp",
+"1024": "assets/img/construction/mg-7406-ba1e70-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/01/_MG_7428.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7428-bfc028-400.webp",
+"1024": "assets/img/construction/mg-7428-bfc028-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/02/_MG_7568.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7568-bb42db-400.webp",
+"1024": "assets/img/construction/mg-7568-bb42db-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/02/_MG_7569.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/mg-7569-77bf9a-400.webp",
+"1024": "assets/img/construction/mg-7569-77bf9a-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/02/_MG_7596.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7596-e206ae-400.webp",
+"1024": "assets/img/construction/mg-7596-e206ae-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/02/_MG_7607.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7607-b9e7c6-400.webp",
+"1024": "assets/img/construction/mg-7607-b9e7c6-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/02/_MG_7618.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-7618-ba2850-400.webp",
+"1024": "assets/img/construction/mg-7618-ba2850-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/03/_MG_0284.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-0284-92d047-400.webp",
+"1024": "assets/img/construction/mg-0284-92d047-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/03/_MG_0331.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-0331-06afa3-400.webp",
+"1024": "assets/img/construction/mg-0331-06afa3-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/03/_MG_0340.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-0340-2372a2-400.webp",
+"1024": "assets/img/construction/mg-0340-2372a2-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/03/_MG_0371.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-0371-5a8e25-400.webp",
+"1024": "assets/img/construction/mg-0371-5a8e25-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/03/_MG_0388.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-0388-36c6e0-400.webp",
+"1024": "assets/img/construction/mg-0388-36c6e0-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/04/DSC_1423.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1423-b9862b-400.webp",
+"1024": "assets/img/construction/dsc-1423-b9862b-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/04/DSC_1439.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1439-a52ceb-400.webp",
+"1024": "assets/img/construction/dsc-1439-a52ceb-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/04/DSC_1508.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1508-0e5859-400.webp",
+"1024": "assets/img/construction/dsc-1508-0e5859-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/04/DSC_1559.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1559-a83f19-400.webp",
+"1024": "assets/img/construction/dsc-1559-a83f19-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/04/DSC_1598.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1598-2e43a0-400.webp",
+"1024": "assets/img/construction/dsc-1598-2e43a0-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/05/620_420_news.jpg": {
+"w": 620,
+"h": 420,
+"files": {
+"400": "assets/img/construction/620-420-news-4af870-400.webp",
+"620": "assets/img/construction/620-420-news-4af870-620.webp"
+}
+},
+"/public/files/hid_bud/2024/05/DSC_5385_2.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-5385-2-72f5ea-400.webp",
+"1024": "assets/img/construction/dsc-5385-2-72f5ea-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/05/DSC_5387.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-5387-895c4a-400.webp",
+"1024": "assets/img/construction/dsc-5387-895c4a-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/05/DSC_5415.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-5415-603863-400.webp",
+"1024": "assets/img/construction/dsc-5415-603863-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/05/DSC_5426.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-5426-93b8fc-400.webp",
+"1024": "assets/img/construction/dsc-5426-93b8fc-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/05/DSC_5450.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-5450-4ba789-400.webp",
+"1024": "assets/img/construction/dsc-5450-4ba789-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_7518-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-7518-hdr-7b409b-400.webp",
+"1024": "assets/img/construction/dsc-7518-hdr-7b409b-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_7616-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-7616-hdr-03b450-400.webp",
+"1024": "assets/img/construction/dsc-7616-hdr-03b450-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_7625-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-7625-hdr-f504fa-400.webp",
+"1024": "assets/img/construction/dsc-7625-hdr-f504fa-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_7641.jpg": {
+"w": 1277,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-7641-44b43d-400.webp",
+"1024": "assets/img/construction/dsc-7641-44b43d-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_7767-HDR.jpg": {
+"w": 1277,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-7767-hdr-9285a4-400.webp",
+"1024": "assets/img/construction/dsc-7767-hdr-9285a4-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_9261.jpg": {
+"w": 1277,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-9261-9b3bd7-400.webp",
+"1024": "assets/img/construction/dsc-9261-9b3bd7-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_9318.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9318-0cada1-400.webp",
+"1024": "assets/img/construction/dsc-9318-0cada1-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_9386.jpg": {
+"w": 1277,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-9386-83f3e0-400.webp",
+"1024": "assets/img/construction/dsc-9386-83f3e0-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/06/DSC_9441.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9441-2667c2-400.webp",
+"1024": "assets/img/construction/dsc-9441-2667c2-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/07/DSC_9130.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-9130-d99c39-400.webp",
+"1024": "assets/img/construction/dsc-9130-d99c39-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/07/DSC_9329.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-9329-c8c741-400.webp",
+"1024": "assets/img/construction/dsc-9329-c8c741-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/08/DSC_1626-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1626-hdr-78bca3-400.webp",
+"1024": "assets/img/construction/dsc-1626-hdr-78bca3-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/08/DSC_1689-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1689-hdr-218c0c-400.webp",
+"1024": "assets/img/construction/dsc-1689-hdr-218c0c-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/08/DSC_1750-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1750-hdr-46685d-400.webp",
+"1024": "assets/img/construction/dsc-1750-hdr-46685d-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/08/DSC_1781.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1781-f56881-400.webp",
+"1024": "assets/img/construction/dsc-1781-f56881-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/08/DSC_1793-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-1793-hdr-12e0e1-400.webp",
+"1024": "assets/img/construction/dsc-1793-hdr-12e0e1-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/09/DSC_6511-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-6511-hdr-355f89-400.webp",
+"1024": "assets/img/construction/dsc-6511-hdr-355f89-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/09/DSC_6517-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-6517-hdr-968bca-400.webp",
+"1024": "assets/img/construction/dsc-6517-hdr-968bca-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/09/DSC_6573.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-6573-3eac75-400.webp",
+"1024": "assets/img/construction/dsc-6573-3eac75-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/09/DSC_6635.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-6635-2f56a8-400.webp",
+"1024": "assets/img/construction/dsc-6635-2f56a8-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/09/DSC_6686.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-6686-89bca1-400.webp",
+"1024": "assets/img/construction/dsc-6686-89bca1-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/10/DSC_9418-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9418-hdr-b29903-400.webp",
+"1024": "assets/img/construction/dsc-9418-hdr-b29903-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/10/DSC_9475-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9475-hdr-566bc4-400.webp",
+"1024": "assets/img/construction/dsc-9475-hdr-566bc4-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/10/DSC_9505-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9505-hdr-ebcd4b-400.webp",
+"1024": "assets/img/construction/dsc-9505-hdr-ebcd4b-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/10/DSC_9511-HDR-2.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9511-hdr-2-37b210-400.webp",
+"1024": "assets/img/construction/dsc-9511-hdr-2-37b210-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/10/DSC_9569-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9569-hdr-289b8b-400.webp",
+"1024": "assets/img/construction/dsc-9569-hdr-289b8b-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/11/DSC_3063_HDR.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-3063-hdr-84b72a-400.webp",
+"1024": "assets/img/construction/dsc-3063-hdr-84b72a-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/11/DSC_3086-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-3086-hdr-5a9837-400.webp",
+"1024": "assets/img/construction/dsc-3086-hdr-5a9837-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/11/DSC_3141-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-3141-hdr-86035d-400.webp",
+"1024": "assets/img/construction/dsc-3141-hdr-86035d-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/11/DSC_3162-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-3162-hdr-1d956e-400.webp",
+"1024": "assets/img/construction/dsc-3162-hdr-1d956e-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/11/DSC_3700-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-3700-hdr-7cf471-400.webp",
+"1024": "assets/img/construction/dsc-3700-hdr-7cf471-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/12/DSC_9020-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9020-hdr-c0498b-400.webp",
+"1024": "assets/img/construction/dsc-9020-hdr-c0498b-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/12/DSC_9041-HDR.jpg": {
+"w": 1920,
+"h": 1277,
+"files": {
+"400": "assets/img/construction/dsc-9041-hdr-22060d-400.webp",
+"1024": "assets/img/construction/dsc-9041-hdr-22060d-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/12/IMG_6696.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/img-6696-16fdf7-400.webp",
+"1024": "assets/img/construction/img-6696-16fdf7-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/12/IMG_6716.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/img-6716-5a8247-400.webp",
+"1024": "assets/img/construction/img-6716-5a8247-1024.webp"
+}
+},
+"/public/files/hid_bud/2024/12/IMG_6722.jpg": {
+"w": 1623,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/img-6722-d2985f-400.webp",
+"1024": "assets/img/construction/img-6722-d2985f-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2391.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2391-15b8cd-400.webp",
+"1024": "assets/img/construction/mg-2391-15b8cd-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2401.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2401-b426f0-400.webp",
+"1024": "assets/img/construction/mg-2401-b426f0-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2408.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2408-119cfc-400.webp",
+"1024": "assets/img/construction/mg-2408-119cfc-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2471.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2471-748e9d-400.webp",
+"1024": "assets/img/construction/mg-2471-748e9d-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2517.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2517-de927f-400.webp",
+"1024": "assets/img/construction/mg-2517-de927f-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2546.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2546-70d879-400.webp",
+"1024": "assets/img/construction/mg-2546-70d879-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/01/_MG_2575.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/mg-2575-027bd4-400.webp",
+"1024": "assets/img/construction/mg-2575-027bd4-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/14.jpg": {
+"w": 3806,
+"h": 2537,
+"files": {
+"400": "assets/img/construction/14-a6500e-400.webp",
+"1024": "assets/img/construction/14-a6500e-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/24.jpg": {
+"w": 3806,
+"h": 2537,
+"files": {
+"400": "assets/img/construction/24-638451-400.webp",
+"1024": "assets/img/construction/24-638451-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/31.jpg": {
+"w": 3600,
+"h": 2400,
+"files": {
+"400": "assets/img/construction/31-9711a4-400.webp",
+"1024": "assets/img/construction/31-9711a4-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/38.jpg": {
+"w": 3570,
+"h": 2380,
+"files": {
+"400": "assets/img/construction/38-940e06-400.webp",
+"1024": "assets/img/construction/38-940e06-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/5.jpg": {
+"w": 3900,
+"h": 2600,
+"files": {
+"400": "assets/img/construction/5-59e0d4-400.webp",
+"1024": "assets/img/construction/5-59e0d4-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/6.jpg": {
+"w": 3600,
+"h": 2400,
+"files": {
+"400": "assets/img/construction/6-c12c27-400.webp",
+"1024": "assets/img/construction/6-c12c27-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/02/8.jpg": {
+"w": 3900,
+"h": 2600,
+"files": {
+"400": "assets/img/construction/8-464c41-400.webp",
+"1024": "assets/img/construction/8-464c41-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/10,1.jpg": {
+"w": 2391,
+"h": 3587,
+"files": {
+"400": "assets/img/construction/10-1-538033-400.webp",
+"1024": "assets/img/construction/10-1-538033-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/23,1.jpg": {
+"w": 2400,
+"h": 3600,
+"files": {
+"400": "assets/img/construction/23-1-c0273b-400.webp",
+"1024": "assets/img/construction/23-1-c0273b-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/29,1.jpg": {
+"w": 2534,
+"h": 3801,
+"files": {
+"400": "assets/img/construction/29-1-f6ff5d-400.webp",
+"1024": "assets/img/construction/29-1-f6ff5d-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/35,1.jpg": {
+"w": 2720,
+"h": 4080,
+"files": {
+"400": "assets/img/construction/35-1-cb7e79-400.webp",
+"1024": "assets/img/construction/35-1-cb7e79-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/42,1.jpg": {
+"w": 2194,
+"h": 3291,
+"files": {
+"400": "assets/img/construction/42-1-15301b-400.webp",
+"1024": "assets/img/construction/42-1-15301b-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/45,1.jpg": {
+"w": 3406,
+"h": 2271,
+"files": {
+"400": "assets/img/construction/45-1-d576ed-400.webp",
+"1024": "assets/img/construction/45-1-d576ed-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/03/5,1.jpg": {
+"w": 3335,
+"h": 2223,
+"files": {
+"400": "assets/img/construction/5-1-b3a2ad-400.webp",
+"1024": "assets/img/construction/5-1-b3a2ad-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/13.jpg": {
+"w": 2910,
+"h": 1940,
+"files": {
+"400": "assets/img/construction/13-61f3b1-400.webp",
+"1024": "assets/img/construction/13-61f3b1-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/24.jpg": {
+"w": 3175,
+"h": 2117,
+"files": {
+"400": "assets/img/construction/24-8845b2-400.webp",
+"1024": "assets/img/construction/24-8845b2-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/31.jpg": {
+"w": 3108,
+"h": 2072,
+"files": {
+"400": "assets/img/construction/31-7260da-400.webp",
+"1024": "assets/img/construction/31-7260da-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/33.jpg": {
+"w": 2811,
+"h": 1874,
+"files": {
+"400": "assets/img/construction/33-1346f3-400.webp",
+"1024": "assets/img/construction/33-1346f3-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/36.jpg": {
+"w": 3043,
+"h": 2028,
+"files": {
+"400": "assets/img/construction/36-ea356c-400.webp",
+"1024": "assets/img/construction/36-ea356c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/4.jpg": {
+"w": 3168,
+"h": 2112,
+"files": {
+"400": "assets/img/construction/4-2f57ac-400.webp",
+"1024": "assets/img/construction/4-2f57ac-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/04/42.jpg": {
+"w": 2985,
+"h": 1990,
+"files": {
+"400": "assets/img/construction/42-381e3b-400.webp",
+"1024": "assets/img/construction/42-381e3b-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/16.jpg": {
+"w": 2808,
+"h": 1872,
+"files": {
+"400": "assets/img/construction/16-e40d7c-400.webp",
+"1024": "assets/img/construction/16-e40d7c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/24.jpg": {
+"w": 3120,
+"h": 2080,
+"files": {
+"400": "assets/img/construction/24-f61cfe-400.webp",
+"1024": "assets/img/construction/24-f61cfe-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/31.jpg": {
+"w": 2700,
+"h": 1800,
+"files": {
+"400": "assets/img/construction/31-3a7000-400.webp",
+"1024": "assets/img/construction/31-3a7000-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/39.jpg": {
+"w": 2808,
+"h": 1872,
+"files": {
+"400": "assets/img/construction/39-6fd44d-400.webp",
+"1024": "assets/img/construction/39-6fd44d-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/54.jpg": {
+"w": 2681,
+"h": 1787,
+"files": {
+"400": "assets/img/construction/54-9f97df-400.webp",
+"1024": "assets/img/construction/54-9f97df-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/55.jpg": {
+"w": 3120,
+"h": 2080,
+"files": {
+"400": "assets/img/construction/55-4759b1-400.webp",
+"1024": "assets/img/construction/55-4759b1-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/05/9.jpg": {
+"w": 3693,
+"h": 2462,
+"files": {
+"400": "assets/img/construction/9-7728e7-400.webp",
+"1024": "assets/img/construction/9-7728e7-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/17.jpg": {
+"w": 3001,
+"h": 2009,
+"files": {
+"400": "assets/img/construction/17-9ae9c6-400.webp",
+"1024": "assets/img/construction/17-9ae9c6-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/27.jpg": {
+"w": 4368,
+"h": 2912,
+"files": {
+"400": "assets/img/construction/27-c14fa1-400.webp",
+"1024": "assets/img/construction/27-c14fa1-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/49.jpg": {
+"w": 3269,
+"h": 2179,
+"files": {
+"400": "assets/img/construction/49-7d726c-400.webp",
+"1024": "assets/img/construction/49-7d726c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/52.jpg": {
+"w": 3120,
+"h": 2080,
+"files": {
+"400": "assets/img/construction/52-7792c6-400.webp",
+"1024": "assets/img/construction/52-7792c6-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/55.jpg": {
+"w": 2850,
+"h": 1900,
+"files": {
+"400": "assets/img/construction/55-92d099-400.webp",
+"1024": "assets/img/construction/55-92d099-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/59.jpg": {
+"w": 3000,
+"h": 2000,
+"files": {
+"400": "assets/img/construction/59-242aad-400.webp",
+"1024": "assets/img/construction/59-242aad-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/63.jpg": {
+"w": 2917,
+"h": 1945,
+"files": {
+"400": "assets/img/construction/63-9e41f7-400.webp",
+"1024": "assets/img/construction/63-9e41f7-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/71.jpg": {
+"w": 3120,
+"h": 2080,
+"files": {
+"400": "assets/img/construction/71-a7dada-400.webp",
+"1024": "assets/img/construction/71-a7dada-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/06/IMG_9960.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/img-9960-37348d-400.webp",
+"1024": "assets/img/construction/img-9960-37348d-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/12.jpg": {
+"w": 2641,
+"h": 1760,
+"files": {
+"400": "assets/img/construction/12-3d7f00-400.webp",
+"1024": "assets/img/construction/12-3d7f00-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/20.jpg": {
+"w": 3204,
+"h": 2136,
+"files": {
+"400": "assets/img/construction/20-42bd5f-400.webp",
+"1024": "assets/img/construction/20-42bd5f-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/34.jpg": {
+"w": 3914,
+"h": 2609,
+"files": {
+"400": "assets/img/construction/34-e68bad-400.webp",
+"1024": "assets/img/construction/34-e68bad-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/38.jpg": {
+"w": 2607,
+"h": 1738,
+"files": {
+"400": "assets/img/construction/38-499d3e-400.webp",
+"1024": "assets/img/construction/38-499d3e-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/46.jpg": {
+"w": 2754,
+"h": 1836,
+"files": {
+"400": "assets/img/construction/46-dc1595-400.webp",
+"1024": "assets/img/construction/46-dc1595-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/47.jpg": {
+"w": 2913,
+"h": 1942,
+"files": {
+"400": "assets/img/construction/47-2d3657-400.webp",
+"1024": "assets/img/construction/47-2d3657-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/48.jpg": {
+"w": 2808,
+"h": 1872,
+"files": {
+"400": "assets/img/construction/48-7adfb4-400.webp",
+"1024": "assets/img/construction/48-7adfb4-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/07/6.jpg": {
+"w": 3387,
+"h": 2258,
+"files": {
+"400": "assets/img/construction/6-f5295c-400.webp",
+"1024": "assets/img/construction/6-f5295c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_7851.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-7851-cc0b97-400.webp",
+"1024": "assets/img/construction/dsc-7851-cc0b97-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8042.jpg": {
+"w": 5556,
+"h": 3709,
+"files": {
+"400": "assets/img/construction/dsc-8042-fd8230-400.webp",
+"1024": "assets/img/construction/dsc-8042-fd8230-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8099.jpg": {
+"w": 6016,
+"h": 4016,
+"files": {
+"400": "assets/img/construction/dsc-8099-677d7a-400.webp",
+"1024": "assets/img/construction/dsc-8099-677d7a-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8131.jpg": {
+"w": 3382,
+"h": 5066,
+"files": {
+"400": "assets/img/construction/dsc-8131-f4af36-400.webp",
+"1024": "assets/img/construction/dsc-8131-f4af36-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8146.jpg": {
+"w": 5575,
+"h": 3722,
+"files": {
+"400": "assets/img/construction/dsc-8146-0bce13-400.webp",
+"1024": "assets/img/construction/dsc-8146-0bce13-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8175.jpg": {
+"w": 5788,
+"h": 3864,
+"files": {
+"400": "assets/img/construction/dsc-8175-ff3d43-400.webp",
+"1024": "assets/img/construction/dsc-8175-ff3d43-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8337.jpg": {
+"w": 5466,
+"h": 3649,
+"files": {
+"400": "assets/img/construction/dsc-8337-7b6cca-400.webp",
+"1024": "assets/img/construction/dsc-8337-7b6cca-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/08/DSC_8363.jpg": {
+"w": 5946,
+"h": 3969,
+"files": {
+"400": "assets/img/construction/dsc-8363-45025c-400.webp",
+"1024": "assets/img/construction/dsc-8363-45025c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2624.jpg": {
+"w": 5166,
+"h": 3449,
+"files": {
+"400": "assets/img/construction/dsc-2624-3c975d-400.webp",
+"1024": "assets/img/construction/dsc-2624-3c975d-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2712.jpg": {
+"w": 5528,
+"h": 3690,
+"files": {
+"400": "assets/img/construction/dsc-2712-faea80-400.webp",
+"1024": "assets/img/construction/dsc-2712-faea80-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2738.jpg": {
+"w": 5337,
+"h": 3563,
+"files": {
+"400": "assets/img/construction/dsc-2738-21a5ed-400.webp",
+"1024": "assets/img/construction/dsc-2738-21a5ed-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2765.jpg": {
+"w": 5748,
+"h": 3837,
+"files": {
+"400": "assets/img/construction/dsc-2765-83bb6c-400.webp",
+"1024": "assets/img/construction/dsc-2765-83bb6c-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2772.jpg": {
+"w": 5679,
+"h": 3791,
+"files": {
+"400": "assets/img/construction/dsc-2772-b37533-400.webp",
+"1024": "assets/img/construction/dsc-2772-b37533-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2794.jpg": {
+"w": 5204,
+"h": 3474,
+"files": {
+"400": "assets/img/construction/dsc-2794-7781a0-400.webp",
+"1024": "assets/img/construction/dsc-2794-7781a0-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2825.jpg": {
+"w": 4759,
+"h": 3177,
+"files": {
+"400": "assets/img/construction/dsc-2825-285b41-400.webp",
+"1024": "assets/img/construction/dsc-2825-285b41-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/09/DSC_2860.jpg": {
+"w": 5614,
+"h": 3748,
+"files": {
+"400": "assets/img/construction/dsc-2860-61c331-400.webp",
+"1024": "assets/img/construction/dsc-2860-61c331-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC03578.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc03578-1ce129-400.webp",
+"1024": "assets/img/construction/dsc03578-1ce129-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC03643.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc03643-36e7f1-400.webp",
+"1024": "assets/img/construction/dsc03643-36e7f1-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC03685.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc03685-6e6ff6-400.webp",
+"1024": "assets/img/construction/dsc03685-6e6ff6-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC03691.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc03691-edc4fb-400.webp",
+"1024": "assets/img/construction/dsc03691-edc4fb-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC04157.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc04157-3732a6-400.webp",
+"1024": "assets/img/construction/dsc04157-3732a6-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC04308.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc04308-eadd76-400.webp",
+"1024": "assets/img/construction/dsc04308-eadd76-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/10/DSC04548.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc04548-13126b-400.webp",
+"1024": "assets/img/construction/dsc04548-13126b-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8316.JPG": {
+"w": 5727,
+"h": 3823,
+"files": {
+"400": "assets/img/construction/dsc-8316-4b5300-400.webp",
+"1024": "assets/img/construction/dsc-8316-4b5300-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8356.JPG": {
+"w": 5631,
+"h": 3759,
+"files": {
+"400": "assets/img/construction/dsc-8356-ac8d46-400.webp",
+"1024": "assets/img/construction/dsc-8356-ac8d46-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8369.JPG": {
+"w": 5300,
+"h": 3538,
+"files": {
+"400": "assets/img/construction/dsc-8369-9c049f-400.webp",
+"1024": "assets/img/construction/dsc-8369-9c049f-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8460.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-8460-6c68b9-400.webp",
+"1024": "assets/img/construction/dsc-8460-6c68b9-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8471.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-8471-07fa1b-400.webp",
+"1024": "assets/img/construction/dsc-8471-07fa1b-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8550.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-8550-ce42b4-400.webp",
+"1024": "assets/img/construction/dsc-8550-ce42b4-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/11/DSC_8613.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-8613-d969e6-400.webp",
+"1024": "assets/img/construction/dsc-8613-d969e6-1024.webp"
+}
+},
+"/public/files/hid_bud/2025/12/DSC_1382.jpg": {
+"w": 5183,
+"h": 3460,
+"files": {
+"400": "assets/img/construction/dsc-1382-aae20c-400.webp",
+"1024": "assets/img/construction/dsc-1382-aae20c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3617.jpg": {
+"w": 4882,
+"h": 3259,
+"files": {
+"400": "assets/img/construction/dsc-3617-d969a8-400.webp",
+"1024": "assets/img/construction/dsc-3617-d969a8-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3681.jpg": {
+"w": 6016,
+"h": 4016,
+"files": {
+"400": "assets/img/construction/dsc-3681-0120da-400.webp",
+"1024": "assets/img/construction/dsc-3681-0120da-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3701.jpg": {
+"w": 3771,
+"h": 2517,
+"files": {
+"400": "assets/img/construction/dsc-3701-c04fa9-400.webp",
+"1024": "assets/img/construction/dsc-3701-c04fa9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3729.jpg": {
+"w": 5317,
+"h": 3549,
+"files": {
+"400": "assets/img/construction/dsc-3729-ea6ca9-400.webp",
+"1024": "assets/img/construction/dsc-3729-ea6ca9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3753.jpg": {
+"w": 6016,
+"h": 4016,
+"files": {
+"400": "assets/img/construction/dsc-3753-ded006-400.webp",
+"1024": "assets/img/construction/dsc-3753-ded006-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3791.jpg": {
+"w": 4887,
+"h": 3262,
+"files": {
+"400": "assets/img/construction/dsc-3791-8ae632-400.webp",
+"1024": "assets/img/construction/dsc-3791-8ae632-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3860.jpg": {
+"w": 5535,
+"h": 3695,
+"files": {
+"400": "assets/img/construction/dsc-3860-60952b-400.webp",
+"1024": "assets/img/construction/dsc-3860-60952b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3918.jpg": {
+"w": 5547,
+"h": 3703,
+"files": {
+"400": "assets/img/construction/dsc-3918-fde654-400.webp",
+"1024": "assets/img/construction/dsc-3918-fde654-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/01/DSC_3953.jpg": {
+"w": 5820,
+"h": 3885,
+"files": {
+"400": "assets/img/construction/dsc-3953-06f676-400.webp",
+"1024": "assets/img/construction/dsc-3953-06f676-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7828.JPG": {
+"w": 4780,
+"h": 3585,
+"files": {
+"400": "assets/img/construction/dsc-7828-90e341-400.webp",
+"1024": "assets/img/construction/dsc-7828-90e341-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7852.JPG": {
+"w": 3585,
+"h": 4780,
+"files": {
+"400": "assets/img/construction/dsc-7852-c9cc1f-400.webp",
+"1024": "assets/img/construction/dsc-7852-c9cc1f-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7879.JPG": {
+"w": 5799,
+"h": 3871,
+"files": {
+"400": "assets/img/construction/dsc-7879-0cf9e1-400.webp",
+"1024": "assets/img/construction/dsc-7879-0cf9e1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7890.JPG": {
+"w": 5963,
+"h": 3981,
+"files": {
+"400": "assets/img/construction/dsc-7890-eb0535-400.webp",
+"1024": "assets/img/construction/dsc-7890-eb0535-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7901.JPG": {
+"w": 4453,
+"h": 3340,
+"files": {
+"400": "assets/img/construction/dsc-7901-966ee9-400.webp",
+"1024": "assets/img/construction/dsc-7901-966ee9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7912.JPG": {
+"w": 5499,
+"h": 3671,
+"files": {
+"400": "assets/img/construction/dsc-7912-19acd5-400.webp",
+"1024": "assets/img/construction/dsc-7912-19acd5-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_7963.JPG": {
+"w": 5579,
+"h": 3724,
+"files": {
+"400": "assets/img/construction/dsc-7963-bc19ba-400.webp",
+"1024": "assets/img/construction/dsc-7963-bc19ba-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_8044.JPG": {
+"w": 5285,
+"h": 3528,
+"files": {
+"400": "assets/img/construction/dsc-8044-efdcf4-400.webp",
+"1024": "assets/img/construction/dsc-8044-efdcf4-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/02/DSC_8074.JPG": {
+"w": 6010,
+"h": 4012,
+"files": {
+"400": "assets/img/construction/dsc-8074-debb3f-400.webp",
+"1024": "assets/img/construction/dsc-8074-debb3f-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04/DSC_7904.JPG": {
+"w": 5771,
+"h": 3852,
+"files": {
+"400": "assets/img/construction/dsc-7904-7e8707-400.webp",
+"1024": "assets/img/construction/dsc-7904-7e8707-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC05419.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc05419-4d1bec-400.webp",
+"1024": "assets/img/construction/dsc05419-4d1bec-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC05540.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc05540-60f4a7-400.webp",
+"1024": "assets/img/construction/dsc05540-60f4a7-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC05603.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc05603-d8a429-400.webp",
+"1024": "assets/img/construction/dsc05603-d8a429-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC05786.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc05786-219fd1-400.webp",
+"1024": "assets/img/construction/dsc05786-219fd1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC05915.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc05915-fac012-400.webp",
+"1024": "assets/img/construction/dsc05915-fac012-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC06066.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc06066-639d8d-400.webp",
+"1024": "assets/img/construction/dsc06066-639d8d-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC06199.jpg": {
+"w": 1280,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc06199-d00c18-400.webp",
+"1024": "assets/img/construction/dsc06199-d00c18-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/DSC06270.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc06270-b07527-400.webp",
+"1024": "assets/img/construction/dsc06270-b07527-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/04_1/заставка.jpg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/img-6d69e7-400.webp",
+"1024": "assets/img/construction/img-6d69e7-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC06885.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc06885-351f3c-400.webp",
+"1024": "assets/img/construction/dsc06885-351f3c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC06939.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc06939-6452d6-400.webp",
+"1024": "assets/img/construction/dsc06939-6452d6-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07143.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07143-d72ea1-400.webp",
+"1024": "assets/img/construction/dsc07143-d72ea1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07264.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07264-167c85-400.webp",
+"1024": "assets/img/construction/dsc07264-167c85-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07309.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07309-238c38-400.webp",
+"1024": "assets/img/construction/dsc07309-238c38-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07319.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07319-cb90f8-400.webp",
+"1024": "assets/img/construction/dsc07319-cb90f8-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07503.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07503-07d985-400.webp",
+"1024": "assets/img/construction/dsc07503-07d985-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07610.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07610-8b85bf-400.webp",
+"1024": "assets/img/construction/dsc07610-8b85bf-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/05/DSC07697.jpg": {
+"w": 1920,
+"h": 1280,
+"files": {
+"400": "assets/img/construction/dsc07697-246929-400.webp",
+"1024": "assets/img/construction/dsc07697-246929-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2292.jpg": {
+"w": 5352,
+"h": 3573,
+"files": {
+"400": "assets/img/construction/dsc-2292-e75726-400.webp",
+"1024": "assets/img/construction/dsc-2292-e75726-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2313.jpg": {
+"w": 4073,
+"h": 2719,
+"files": {
+"400": "assets/img/construction/dsc-2313-31f625-400.webp",
+"1024": "assets/img/construction/dsc-2313-31f625-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2345.jpg": {
+"w": 5068,
+"h": 3383,
+"files": {
+"400": "assets/img/construction/dsc-2345-a8af6c-400.webp",
+"1024": "assets/img/construction/dsc-2345-a8af6c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2400.jpg": {
+"w": 3834,
+"h": 5743,
+"files": {
+"400": "assets/img/construction/dsc-2400-36cfdb-400.webp",
+"1024": "assets/img/construction/dsc-2400-36cfdb-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2523.jpg": {
+"w": 4915,
+"h": 3281,
+"files": {
+"400": "assets/img/construction/dsc-2523-881dd8-400.webp",
+"1024": "assets/img/construction/dsc-2523-881dd8-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2530.jpg": {
+"w": 5368,
+"h": 3583,
+"files": {
+"400": "assets/img/construction/dsc-2530-28fec0-400.webp",
+"1024": "assets/img/construction/dsc-2530-28fec0-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2590.jpg": {
+"w": 3956,
+"h": 5926,
+"files": {
+"400": "assets/img/construction/dsc-2590-a5abd4-400.webp",
+"1024": "assets/img/construction/dsc-2590-a5abd4-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2647.jpg": {
+"w": 3501,
+"h": 5244,
+"files": {
+"400": "assets/img/construction/dsc-2647-125fa7-400.webp",
+"1024": "assets/img/construction/dsc-2647-125fa7-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/06/DSC_2741.jpg": {
+"w": 5300,
+"h": 3538,
+"files": {
+"400": "assets/img/construction/dsc-2741-d4a3b9-400.webp",
+"1024": "assets/img/construction/dsc-2741-d4a3b9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_3983.jpg": {
+"w": 3262,
+"h": 4887,
+"files": {
+"400": "assets/img/construction/dsc-3983-896cd7-400.webp",
+"1024": "assets/img/construction/dsc-3983-896cd7-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4094.jpg": {
+"w": 5793,
+"h": 3867,
+"files": {
+"400": "assets/img/construction/dsc-4094-edbef6-400.webp",
+"1024": "assets/img/construction/dsc-4094-edbef6-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4094_2.jpg": {
+"w": 1618,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-4094-2-835d2f-400.webp",
+"1024": "assets/img/construction/dsc-4094-2-835d2f-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4099.jpg": {
+"w": 4592,
+"h": 3065,
+"files": {
+"400": "assets/img/construction/dsc-4099-a4d0c1-400.webp",
+"1024": "assets/img/construction/dsc-4099-a4d0c1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4157.jpg": {
+"w": 5404,
+"h": 3607,
+"files": {
+"400": "assets/img/construction/dsc-4157-1eb33b-400.webp",
+"1024": "assets/img/construction/dsc-4157-1eb33b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4211.jpg": {
+"w": 3803,
+"h": 5697,
+"files": {
+"400": "assets/img/construction/dsc-4211-6c5e61-400.webp",
+"1024": "assets/img/construction/dsc-4211-6c5e61-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4238.jpg": {
+"w": 5602,
+"h": 3740,
+"files": {
+"400": "assets/img/construction/dsc-4238-16bd3c-400.webp",
+"1024": "assets/img/construction/dsc-4238-16bd3c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4277.jpg": {
+"w": 3590,
+"h": 5378,
+"files": {
+"400": "assets/img/construction/dsc-4277-d85e43-400.webp",
+"1024": "assets/img/construction/dsc-4277-d85e43-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4346.jpg": {
+"w": 4016,
+"h": 6016,
+"files": {
+"400": "assets/img/construction/dsc-4346-aa3758-400.webp",
+"1024": "assets/img/construction/dsc-4346-aa3758-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/07/DSC_4358.jpg": {
+"w": 5370,
+"h": 3585,
+"files": {
+"400": "assets/img/construction/dsc-4358-7e83c1-400.webp",
+"1024": "assets/img/construction/dsc-4358-7e83c1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4370.jpg": {
+"w": 5755,
+"h": 3842,
+"files": {
+"400": "assets/img/construction/dsc-4370-b098bf-400.webp",
+"1024": "assets/img/construction/dsc-4370-b098bf-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4477.jpg": {
+"w": 4637,
+"h": 3095,
+"files": {
+"400": "assets/img/construction/dsc-4477-af0bd1-400.webp",
+"1024": "assets/img/construction/dsc-4477-af0bd1-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4487.jpg": {
+"w": 5081,
+"h": 3392,
+"files": {
+"400": "assets/img/construction/dsc-4487-cc675b-400.webp",
+"1024": "assets/img/construction/dsc-4487-cc675b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4536.jpg": {
+"w": 5665,
+"h": 3782,
+"files": {
+"400": "assets/img/construction/dsc-4536-0269fe-400.webp",
+"1024": "assets/img/construction/dsc-4536-0269fe-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4554.jpg": {
+"w": 3728,
+"h": 5585,
+"files": {
+"400": "assets/img/construction/dsc-4554-0ffc1c-400.webp",
+"1024": "assets/img/construction/dsc-4554-0ffc1c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4644.jpg": {
+"w": 5983,
+"h": 3994,
+"files": {
+"400": "assets/img/construction/dsc-4644-c74c5b-400.webp",
+"1024": "assets/img/construction/dsc-4644-c74c5b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4705.jpg": {
+"w": 3281,
+"h": 4915,
+"files": {
+"400": "assets/img/construction/dsc-4705-0b5a1d-400.webp",
+"1024": "assets/img/construction/dsc-4705-0b5a1d-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4825.jpg": {
+"w": 3993,
+"h": 5982,
+"files": {
+"400": "assets/img/construction/dsc-4825-dbb0e3-400.webp",
+"1024": "assets/img/construction/dsc-4825-dbb0e3-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/08/DSC_4888.jpg": {
+"w": 3889,
+"h": 5825,
+"files": {
+"400": "assets/img/construction/dsc-4888-807bad-400.webp",
+"1024": "assets/img/construction/dsc-4888-807bad-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_4934.jpg": {
+"w": 1617,
+"h": 1080,
+"files": {
+"400": "assets/img/construction/dsc-4934-a66a61-400.webp",
+"1024": "assets/img/construction/dsc-4934-a66a61-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_4950.jpg": {
+"w": 5243,
+"h": 3500,
+"files": {
+"400": "assets/img/construction/dsc-4950-05cebc-400.webp",
+"1024": "assets/img/construction/dsc-4950-05cebc-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5035.jpg": {
+"w": 4016,
+"h": 6016,
+"files": {
+"400": "assets/img/construction/dsc-5035-73e2ef-400.webp",
+"1024": "assets/img/construction/dsc-5035-73e2ef-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5110.jpg": {
+"w": 3462,
+"h": 5186,
+"files": {
+"400": "assets/img/construction/dsc-5110-03e765-400.webp",
+"1024": "assets/img/construction/dsc-5110-03e765-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5131.jpg": {
+"w": 5856,
+"h": 3909,
+"files": {
+"400": "assets/img/construction/dsc-5131-757c36-400.webp",
+"1024": "assets/img/construction/dsc-5131-757c36-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5147.jpg": {
+"w": 5507,
+"h": 3676,
+"files": {
+"400": "assets/img/construction/dsc-5147-12b33c-400.webp",
+"1024": "assets/img/construction/dsc-5147-12b33c-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5179.jpg": {
+"w": 3913,
+"h": 5862,
+"files": {
+"400": "assets/img/construction/dsc-5179-d3646f-400.webp",
+"1024": "assets/img/construction/dsc-5179-d3646f-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5278.jpg": {
+"w": 3832,
+"h": 5741,
+"files": {
+"400": "assets/img/construction/dsc-5278-d7ac6e-400.webp",
+"1024": "assets/img/construction/dsc-5278-d7ac6e-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/09/DSC_5324.jpg": {
+"w": 5284,
+"h": 3527,
+"files": {
+"400": "assets/img/construction/dsc-5324-7ce851-400.webp",
+"1024": "assets/img/construction/dsc-5324-7ce851-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8411.jpg": {
+"w": 5220,
+"h": 3485,
+"files": {
+"400": "assets/img/construction/dsc-8411-a637a9-400.webp",
+"1024": "assets/img/construction/dsc-8411-a637a9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8419.jpg": {
+"w": 5850,
+"h": 3905,
+"files": {
+"400": "assets/img/construction/dsc-8419-26164b-400.webp",
+"1024": "assets/img/construction/dsc-8419-26164b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8555.jpg": {
+"w": 5919,
+"h": 3951,
+"files": {
+"400": "assets/img/construction/dsc-8555-fd9c90-400.webp",
+"1024": "assets/img/construction/dsc-8555-fd9c90-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8591.jpg": {
+"w": 3690,
+"h": 5528,
+"files": {
+"400": "assets/img/construction/dsc-8591-d9bef9-400.webp",
+"1024": "assets/img/construction/dsc-8591-d9bef9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8625.jpg": {
+"w": 3336,
+"h": 4998,
+"files": {
+"400": "assets/img/construction/dsc-8625-756fa7-400.webp",
+"1024": "assets/img/construction/dsc-8625-756fa7-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8711.jpg": {
+"w": 4863,
+"h": 3246,
+"files": {
+"400": "assets/img/construction/dsc-8711-133473-400.webp",
+"1024": "assets/img/construction/dsc-8711-133473-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8739.jpg": {
+"w": 5659,
+"h": 3778,
+"files": {
+"400": "assets/img/construction/dsc-8739-e40165-400.webp",
+"1024": "assets/img/construction/dsc-8739-e40165-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8742.jpg": {
+"w": 2644,
+"h": 3961,
+"files": {
+"400": "assets/img/construction/dsc-8742-13545b-400.webp",
+"1024": "assets/img/construction/dsc-8742-13545b-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/10/DSC_8895.jpg": {
+"w": 3850,
+"h": 5767,
+"files": {
+"400": "assets/img/construction/dsc-8895-6836ee-400.webp",
+"1024": "assets/img/construction/dsc-8895-6836ee-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1046.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1046-50c247-400.webp",
+"1024": "assets/img/construction/dsc-1046-50c247-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1197.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1197-ebf9a9-400.webp",
+"1024": "assets/img/construction/dsc-1197-ebf9a9-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1252.jpg": {
+"w": 1440,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-1252-0676e5-400.webp",
+"1024": "assets/img/construction/dsc-1252-0676e5-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1267.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1267-5538bf-400.webp",
+"1024": "assets/img/construction/dsc-1267-5538bf-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1273.jpg": {
+"w": 1440,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-1273-b2c433-400.webp",
+"1024": "assets/img/construction/dsc-1273-b2c433-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1287.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1287-7f4067-400.webp",
+"1024": "assets/img/construction/dsc-1287-7f4067-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1300.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1300-8992b0-400.webp",
+"1024": "assets/img/construction/dsc-1300-8992b0-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1307.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1307-d7d9be-400.webp",
+"1024": "assets/img/construction/dsc-1307-d7d9be-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1360.jpg": {
+"w": 1920,
+"h": 1282,
+"files": {
+"400": "assets/img/construction/dsc-1360-e83429-400.webp",
+"1024": "assets/img/construction/dsc-1360-e83429-1024.webp"
+}
+},
+"/public/files/hid_bud/2026/11/DSC_1392.jpg": {
+"w": 1440,
+"h": 1920,
+"files": {
+"400": "assets/img/construction/dsc-1392-2e38b6-400.webp",
+"1024": "assets/img/construction/dsc-1392-2e38b6-1024.webp"
+}
+},
+"/public/files/home_slider/slide_1.jpg": {
+"w": 905,
+"h": 578,
+"files": {
+"905": "assets/img/home/slide-1-b32e0e-905.webp"
+}
+},
+"/public/files/home_slider/slide_2.jpg": {
+"w": 905,
+"h": 578,
+"files": {
+"905": "assets/img/home/slide-2-38c302-905.webp"
+}
+},
+"/public/files/home_slider/slide_3.jpg": {
+"w": 905,
+"h": 578,
+"files": {
+"905": "assets/img/home/slide-3-0e5afd-905.webp"
+}
+},
+"/public/files/houses/bg_houses.jpg": {
+"w": 1310,
+"h": 969,
+"files": {
+"800": "assets/img/home/bg-houses-ece953-800.webp",
+"1310": "assets/img/home/bg-houses-ece953-1310.webp"
+}
+},
+"/public/files/houses/houses_mini.jpg": {
+"w": 243,
+"h": 203,
+"files": {
+"243": "assets/img/home/houses-mini-538db4-243.webp"
+}
+},
+"/public/files/news/1.jpg": {
+"w": 770,
+"h": 441,
+"files": {
+"480": "assets/img/news/1-45b560-480.webp",
+"770": "assets/img/news/1-45b560-770.webp"
+}
+},
+"/public/files/news/25нових_закладів.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/25-e2a1a7-480.webp",
+"960": "assets/img/news/25-e2a1a7-960.webp"
+}
+},
+"/public/files/news/3.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/3-571c2e-480.webp",
+"960": "assets/img/news/3-571c2e-960.webp"
+}
+},
+"/public/files/news/IMG_9960.jpeg": {
+"w": 1620,
+"h": 1080,
+"files": {
+"480": "assets/img/news/img-9960-090541-480.webp",
+"960": "assets/img/news/img-9960-090541-960.webp"
+}
+},
+"/public/files/news/MyCollages_2_.jpg": {
+"w": 1728,
+"h": 1080,
+"files": {
+"480": "assets/img/news/mycollages-2-088476-480.webp",
+"960": "assets/img/news/mycollages-2-088476-960.webp"
+}
+},
+"/public/files/news/Screenshot_1 - Copy 1.jpg": {
+"w": 1919,
+"h": 1079,
+"files": {
+"480": "assets/img/news/screenshot-1-copy-1-ffe618-480.webp",
+"960": "assets/img/news/screenshot-1-copy-1-ffe618-960.webp"
+}
+},
+"/public/files/news/_MG_1825_bud2.jpg": {
+"w": 1276,
+"h": 718,
+"files": {
+"480": "assets/img/news/mg-1825-bud2-5e32e1-480.webp",
+"960": "assets/img/news/mg-1825-bud2-5e32e1-960.webp"
+}
+},
+"/public/files/news/komora.jpg": {
+"w": 1440,
+"h": 1080,
+"files": {
+"480": "assets/img/news/komora-cca91e-480.webp",
+"960": "assets/img/news/komora-cca91e-960.webp"
+}
+},
+"/public/files/news/photo_2024_05_16_12_48_35.jpg": {
+"w": 1280,
+"h": 670,
+"files": {
+"480": "assets/img/news/photo-2024-05-16-12-48-35-ecddd9-480.webp",
+"960": "assets/img/news/photo-2024-05-16-12-48-35-ecddd9-960.webp"
+}
+},
+"/public/files/news/photo_2024_11_08_13_59_23.jpg": {
+"w": 1280,
+"h": 853,
+"files": {
+"480": "assets/img/news/photo-2024-11-08-13-59-23-be6dad-480.webp",
+"960": "assets/img/news/photo-2024-11-08-13-59-23-be6dad-960.webp"
+}
+},
+"/public/files/news/planyvania promo/1200_x_628px_1.png": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/1200-x-628px-1-a254d9-480.webp",
+"960": "assets/img/news/1200-x-628px-1-a254d9-960.webp"
+}
+},
+"/public/files/news/promo/1200_x_628px_5_1_.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/1200-x-628px-5-1-e6cc1b-480.webp",
+"960": "assets/img/news/1200-x-628px-5-1-e6cc1b-960.webp"
+}
+},
+"/public/files/news/promo/2026_11_02_14_59.13.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/2026-11-02-14-59-13-f9f25d-480.webp",
+"960": "assets/img/news/2026-11-02-14-59-13-f9f25d-960.webp"
+}
+},
+"/public/files/news/rezervne-zhyvlennya.jpg": {
+"w": 1920,
+"h": 1004,
+"files": {
+"480": "assets/img/news/rezervne-zhyvlennya-09dbc7-480.webp",
+"960": "assets/img/news/rezervne-zhyvlennya-09dbc7-960.webp"
+}
+},
+"/public/files/news/stratbud7.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/stratbud7-e84f2d-480.webp",
+"960": "assets/img/news/stratbud7-e84f2d-960.webp"
+}
+},
+"/public/files/news/Дизайн_без_назви_2.jpg": {
+"w": 1920,
+"h": 1080,
+"files": {
+"480": "assets/img/news/2-f677e7-480.webp",
+"960": "assets/img/news/2-f677e7-960.webp"
+}
+},
+"/public/files/news/Діброва_Пост_перший_тиждень_к.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/img-3f47f5-480.webp",
+"960": "assets/img/news/img-3f47f5-960.webp"
+}
+},
+"/public/files/news/Паркінг_2_1_.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/2-1-ed7431-480.webp",
+"960": "assets/img/news/2-1-ed7431-960.webp"
+}
+},
+"/public/files/news/Рейтинг_забудовників_770_x_441_п.jpg": {
+"w": 770,
+"h": 441,
+"files": {
+"480": "assets/img/news/770-x-441-02b404-480.webp",
+"770": "assets/img/news/770-x-441-02b404-770.webp"
+}
+},
+"/public/files/news/діброва_1200х628 - Copy 1.png": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/1200-628-copy-1-448adf-480.webp",
+"960": "assets/img/news/1200-628-copy-1-448adf-960.webp"
+}
+},
+"/public/files/news/нові_заклади.jpg": {
+"w": 1200,
+"h": 628,
+"files": {
+"480": "assets/img/news/img-527c7f-480.webp",
+"960": "assets/img/news/img-527c7f-960.webp"
+}
+},
+"/public/files/news/про_компанію_копия_770_x_441_п.).jpg": {
+"w": 1829,
+"h": 1047,
+"files": {
+"480": "assets/img/news/770-x-441-386d8b-480.webp",
+"960": "assets/img/news/770-x-441-386d8b-960.webp"
+}
+},
+"/public/files/uchasniki/IB_Alliance.png": {
+"w": 1920,
+"h": 556,
+"files": {
+"400": "assets/img/brand/ib-alliance-c9595d-400.webp"
+}
+},
+"/public/img/pres_form_bg_new.png": {
+"w": 1216,
+"h": 776,
+"files": {
+"640": "assets/img/brand/pres-form-bg-new-793904-640.webp",
+"1216": "assets/img/brand/pres-form-bg-new-793904-1216.webp"
+}
+}
+}

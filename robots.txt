@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_src/
+Disallow: /ua/dyakuyemo/
+
+Sitemap: https://dibrovapark.com.ua/sitemap.xml
